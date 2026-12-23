@@ -1,0 +1,1 @@
+Upload the contents of this folder to public_html. Open index.html. Original SVG illustrations are included. Contact form downloads a local enquiry only; connect a backend before launch. Legal pages are drafts; add verified business details and review policies.
